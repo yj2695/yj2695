@@ -1,48 +1,83 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="안녕하세요, 유진의 GitHub입니다">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=9FDCF6&height=170&section=header&text=%20Yoojin's%20Github&fontSize=50&fontColor=FFFFFF)
+## 🌷 하는 일
 
-## [🤗 Hi, I'm yoojin!]
+마케팅 데이터 플랫폼을 만들고 운영하는 일을 해 왔어요.
 
-반갑습니다. 성장을 추구하는 개발자 정유진입니다✨ </br>
+🧩 Java와 Spring Boot로 API와 배치 개발<br>
+📦 Python과 BigQuery로 데이터 수집 파이프라인 구축<br>
+🐳 Docker로 리눅스 서버에 배포하고 운영<br>
+🎨 필요할 땐 React로 화면까지
 
-</br>
+## 💭 관심 있는 분야
 
-## [✨ Skills & Tools]
+<p>
+  <img src="./assets/interest-cloud.svg" width="24%" alt="클라우드, DevOps">
+  <img src="./assets/interest-backend.svg" width="24%" alt="백엔드, 아키텍처">
+  <img src="./assets/interest-infra.svg" width="24%" alt="인프라, 네트워크">
+  <img src="./assets/interest-data.svg" width="24%" alt="데이터">
+</p>
 
-![java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white)
-![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 🧸 스킬
 
+**Backend**
 
-![spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=Oracle&logoColor=white)
+<p>
+  <img src="./assets/skills/java.svg" height="92" alt="Java">
+  <img src="./assets/skills/spring-boot.svg" height="92" alt="Spring Boot">
+  <img src="./assets/skills/python.svg" height="92" alt="Python">
+  <img src="./assets/skills/fastapi.svg" height="92" alt="FastAPI">
+</p>
 
+**Data**
 
-![eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
-![vscode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+<p>
+  <img src="./assets/skills/mysql.svg" height="92" alt="MySQL">
+  <img src="./assets/skills/bigquery.svg" height="92" alt="BigQuery">
+  <img src="./assets/skills/postgresql.svg" height="92" alt="PostgreSQL">
+  <img src="./assets/skills/oracle.svg" height="92" alt="Oracle">
+  <img src="./assets/skills/sqlite.svg" height="92" alt="SQLite">
+  <img src="./assets/skills/superset.svg" height="92" alt="Superset">
+</p>
 
-![discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)
-![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![sourcetree](https://img.shields.io/badge/Sourcetree-0052CC?style=for-the-badge&logo=Sourcetree&logoColor=white)
+**Frontend**
 
+<p>
+  <img src="./assets/skills/react.svg" height="92" alt="React">
+  <img src="./assets/skills/typescript.svg" height="92" alt="TypeScript">
+  <img src="./assets/skills/javascript.svg" height="92" alt="JavaScript">
+  <img src="./assets/skills/redux.svg" height="92" alt="Redux">
+  <img src="./assets/skills/ant-design.svg" height="92" alt="Ant Design">
+  <img src="./assets/skills/thymeleaf.svg" height="92" alt="Thymeleaf">
+  <img src="./assets/skills/jquery.svg" height="92" alt="jQuery">
+  <img src="./assets/skills/html5.svg" height="92" alt="HTML5">
+  <img src="./assets/skills/css3.svg" height="92" alt="CSS3">
+</p>
 
-</br>
+**Cloud & DevOps**
 
+<p>
+  <img src="./assets/skills/naver-cloud.svg" height="92" alt="NAVER Cloud">
+  <img src="./assets/skills/docker.svg" height="92" alt="Docker">
+  <img src="./assets/skills/linux.svg" height="92" alt="Linux">
+  <img src="./assets/skills/github-actions.svg" height="92" alt="GitHub Actions">
+  <img src="./assets/skills/prometheus.svg" height="92" alt="Prometheus">
+</p>
 
+**Automation & Test**
 
-## [🗂 Project]
-#### [🔗 Oliview (2023.09 ~ 2023.11)](https://github.com/team-farmers/Oliview)
+<p>
+  <img src="./assets/skills/n8n.svg" height="92" alt="n8n">
+  <img src="./assets/skills/selenium.svg" height="92" alt="Selenium">
+  <img src="./assets/skills/playwright.svg" height="92" alt="Playwright">
+  <img src="./assets/skills/pytest.svg" height="92" alt="pytest">
+</p>
 
+**Tools**
 
-#### [🔗 conBee (2023.11 ~ 2023.12)](https://github.com/Bee-Keepers/conbee)
-
-
-
-
-</br>
-
-
-</div>
-
+<p>
+  <img src="./assets/skills/git.svg" height="92" alt="Git">
+  <img src="./assets/skills/github.svg" height="92" alt="GitHub">
+  <img src="./assets/skills/figma.svg" height="92" alt="Figma">
+  <img src="./assets/skills/claude-code.svg" height="92" alt="Claude Code">
+</p>
