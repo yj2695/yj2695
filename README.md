@@ -5,9 +5,9 @@
 마케팅 데이터 분석 플랫폼을 만들고 운영하는 일을 해 왔어요.
 
 🧩 Java와 Spring Boot로 API와 배치 개발<br>
+🎨 React와 TypeScript로 리포트와 관리자 화면 개발<br>
 📦 Python과 BigQuery로 데이터 수집 파이프라인 구축<br>
-🐳 Docker로 리눅스 서버에 배포하고 운영<br>
-🎨 필요할 땐 React로 화면까지
+🐳 Docker로 리눅스 서버에 배포하고 운영
 
 ## 💭 관심 있는 분야
 
