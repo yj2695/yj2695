@@ -12,10 +12,11 @@
 ## 💭 관심 있는 분야
 
 <p>
-  <img src="./assets/interest-cloud.svg" width="24%" alt="클라우드, DevOps">
-  <img src="./assets/interest-backend.svg" width="24%" alt="백엔드, 아키텍처">
-  <img src="./assets/interest-infra.svg" width="24%" alt="인프라, 네트워크">
-  <img src="./assets/interest-data.svg" width="24%" alt="데이터">
+  <img src="./assets/interest-cloud.svg" width="19%" alt="클라우드, DevOps">
+  <img src="./assets/interest-backend.svg" width="19%" alt="백엔드, 아키텍처">
+  <img src="./assets/interest-infra.svg" width="19%" alt="인프라, 네트워크">
+  <img src="./assets/interest-data.svg" width="19%" alt="데이터">
+  <img src="./assets/interest-security.svg" width="19%" alt="보안, 개인정보보호">
 </p>
 
 ## 🧸 스킬
@@ -25,6 +26,7 @@
 <p>
   <img src="./assets/skills/java.svg" height="92" alt="Java">
   <img src="./assets/skills/spring-boot.svg" height="92" alt="Spring Boot">
+  <img src="./assets/skills/spring-batch.svg" height="92" alt="Spring Batch">
   <img src="./assets/skills/python.svg" height="92" alt="Python">
   <img src="./assets/skills/fastapi.svg" height="92" alt="FastAPI">
 </p>
